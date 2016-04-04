@@ -7,5 +7,7 @@ https://github.com/Spicca/MTEC2280/blob/master/DD.py
 Current Issues:
 
 -Game goes over the selected amount of levels.
+
 -HP does not compute correctly on boss level.
+
 -Game requires "dumbed-down" code to allow for incorrect input
