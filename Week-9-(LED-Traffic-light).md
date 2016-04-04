@@ -10,9 +10,13 @@
 
  void loop() {
    
-   digitalWrite(11, HIGH);  
+   digitalWrite(11, HIGH);
+
+delay(400);    
 
    digitalWrite(10, HIGH);
+
+delay(400);  
  
    digitalWrite(9, HIGH);  
   
