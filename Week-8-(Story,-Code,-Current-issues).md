@@ -4,7 +4,7 @@ Character travels through "hell", defeating enemies and picking up items through
 
 https://github.com/Spicca/MTEC2280/blob/master/DD.py
 
-Current Issues:
+**Current Issues:**
 
 -Game goes over the selected amount of levels.
 
@@ -12,7 +12,7 @@ Current Issues:
 
 -Game requires "dumbed-down" code to allow for incorrect input
 
-Future Expansion:
+**Future Expansion:**
 
 -Add more rooms(levels) to the game with increasing difficulty.
 
