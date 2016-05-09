@@ -1,10 +1,10 @@
-Mode1:
+Mode1 (OFF):
 https://github.com/Spicca/MTEC2280/blob/master/20160509_162533.jpg
 
-Mode2:
+Mode2 (FULL BRIGHT):
 https://github.com/Spicca/MTEC2280/blob/master/20160509_162537.jpg
 
-Mode3:
+Mode3 (HALF BRIGHT):
 https://github.com/Spicca/MTEC2280/blob/master/20160509_162542.jpg
 
 Code:
