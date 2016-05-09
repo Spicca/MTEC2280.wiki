@@ -4,7 +4,7 @@ https://github.com/Spicca/MTEC2280/blob/master/20160509_162533.jpg
 Mode2 (FULL BRIGHT):
 https://github.com/Spicca/MTEC2280/blob/master/20160509_162537.jpg
 
-Mode3 (HALF BRIGHT):
+Mode3 (FADE TO BRIGHT):
 https://github.com/Spicca/MTEC2280/blob/master/20160509_162542.jpg
 
 Code:
