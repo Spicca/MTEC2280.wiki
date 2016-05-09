@@ -16,8 +16,6 @@ int switchRead = 4;
 int mode = 1;
 
 boolean pressing = false;
-
-//Mode 2 Variables
 int counter = 0;
 
 long pMillis = 0;
@@ -27,7 +25,6 @@ int interval = 100;
 boolean flipFlop = false;
 
 void setup() {
-  // put your setup code here, to run once:
   pinMode(ledPin, OUTPUT);
   pinMode(switchPin, INPUT);
   Serial.begin(9600);
@@ -36,7 +33,6 @@ void setup() {
 void loop() {
 
   switchRead = digitalRead(switchPin);
-  //Serial.println(switchRead);
 
   if (switchRead == 1) {
     pressing = true;
