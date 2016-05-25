@@ -1,5 +1,5 @@
 **Story:**
-Myth has it that their is a maze in a park that if you stay there until midnight you'll be trapped forever.
+Myth has it that there is a maze in a park that if you stay there until midnight you'll be trapped forever.
 John tries to see if the myth is true, so one day he goes into that parks maze, and stood there until midnight,
 only to find it to be true. John tries to get out as soon as he can only to fall in vain.
 John finds himself trapped in a maze, he try to get out by following a path and a door is locked blocking his path, 
