@@ -1,0 +1,21 @@
+**Summary:**
+For our final project, James and I decided to recreate our game. Initially, we made a dungeon crawling game where users would input commands and travel through levels, having to fight enemies on the way and collect items that may help or harm the player. We found that our game was completely based in Python with no physical or tangible elements in real life for the user to interact with. For our new game we have decided to take a new approach involving both arduino and python, with more emphasis on the tangible Arduino side. This game is minigame based, giving the users commands within the terminal to carry-out by completing tasks on the Arduino. Once a task is complete, a serial signal is sent to the python side of the game to allow the user to move forward through the "levels" and issue the next commands. So far, we have been able to implement 4 levels with four distinct hardware used to complete them. Once the 4th minigame is complete, the game is reset and the player may choose to restart. 
+
+**Types of Minigames:**
+* Light sensor manipulation
+* Temperture sensor manipulation
+* Button input
+* Distance sensor manipulation
+
+**Components Used:**
+* 1 Light sensor
+* 1 Temperture sensor
+* 1 Button 
+* 1 Echo/Distance sensor
+* 1 RGB LED for user feedback
+* 1 Piezo buzzer
+
+**Issues:**
+One of the major issues with our project came with the sending and receiving of serial messages. Many of the components of the minigame would send messages without a user manipulation, which would throw off the level progression of the player. Another issue is that with multiple components, more wiring was needed than anticipated. This cluttered the breadboard and also the Arduino. The cluttered board was still usable, but not user friendly as it was hard to reach certain components. 
+
+
