@@ -25,9 +25,11 @@ For our final project, James and I decided to recreate our game. Initially, we m
 * 1 Piezo buzzer
 
 **Issues:**
+
 One of the major issues with our project came with the sending and receiving of serial messages. Many of the components of the minigame would send messages without a user manipulation, which would throw off the level progression of the player. Another issue is that with multiple components, more wiring was needed than anticipated. This cluttered the breadboard and also the Arduino. The cluttered board was still usable, but not user friendly as it was hard to reach certain components.
 
 **Future Expansion/Improvement:**
+
 Something we hope to see with this type of game in the future would be a dedicated breadboard with soldered attachments and fixed components. Having soldered attachments might help with the cluttered board and fix the position of each component as to not have complications with detached or moving parts. We would also hope to implement a casing for the whole Arduino with components visible. One approach could be to attach a battery and screen to allow for the game to be mobile rather than relying on the use of the computer. 
 
 **Arduino Code:**
