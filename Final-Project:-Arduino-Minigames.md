@@ -31,3 +31,8 @@ https://github.com/Spicca/MTEC2280/blob/master/Minigame.txt
 
 **Pictures:**
 
+https://github.com/Spicca/MTEC2280/blob/master/20160524_232330.jpg
+
+https://github.com/Spicca/MTEC2280/blob/master/20160524_232341.jpg
+
+https://github.com/Spicca/MTEC2280/blob/master/20160524_232354.jpg
